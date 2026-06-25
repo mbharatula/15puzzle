@@ -119,16 +119,6 @@ http://localhost:8000
 
 ---
 
-## Future Improvements
-
-* Touch swipe controls
-* Custom victory modal
-* Tile movement animations
-* Image-based puzzle mode
-* Sound effects
-
----
-
 ## License
 
 This project is developed for educational purposes.
