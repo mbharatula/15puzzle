@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>15 Puzzle</title>
+
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>15 Puzzle</h1>
+      <div class="stats">
+        <div>
+          Moves:
+          <span id="move-count">0</span>
+        </div>
+
+        <div>
+          Time:
+          <span id="timer">00:00</span>
+        </div>
+      </div>
+      <div class="controls">
+        <select id="size-select">
+          <option value="3">3 × 3</option>
+          <option value="4" selected>4 × 4</option>
+          <option value="5">5 × 5</option>
+        </select>
+
+        <select id="difficulty-select">
+          <option value="100">Easy</option>
+          <option value="500" selected>Medium</option>
+          <option value="1000">Hard</option>
+        </select>
+
+        <button id="new-game-btn">New Game</button>
+      </div>
+
+      <div id="board"></div>
+      <div class="leaderboard">
+        <h2>Leaderboard</h2>
+
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Size</th>
+              <th>Difficulty</th>
+              <th>Time</th>
+              <th>Moves</th>
+            </tr>
+          </thead>
+
+          <tbody id="leaderboard-body"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <script type="module" src="./js/script.js"></script>
+  </body>
+</html>
